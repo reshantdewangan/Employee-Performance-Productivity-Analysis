@@ -212,7 +212,6 @@ employee-performance-analysis/
 ├── images/
 │   └── dashboard.png
 │
-├── promptforreadme.txt
 └── README.md
 ```
 
